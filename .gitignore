@@ -1,0 +1,29 @@
+# --- Ant & NetBeans (Lo más importante) ---
+/build/
+/dist/
+/nbproject/private/
+# nbproject/private guarda configuraciones de TU usuario (ventanas abiertas, rutas locales)
+# y no debe compartirse.
+
+# --- Archivos compilados (Por seguridad) ---
+*.class
+*.log
+*.ctxt
+
+# --- IntelliJ IDEA (Vi carpetas 'out' y archivos .iml en tu estructura) ---
+.idea/
+/out/
+*.iml
+*.iws
+*.ipr
+
+# --- Sistema Operativo (Windows/Mac) ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- VS Code (Por si acaso lo abres ahí) ---
+.vscode/
+
+# --- Maven (Por si en el futuro migras y quedan rastros) ---
+/target/

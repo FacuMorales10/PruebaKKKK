@@ -48,7 +48,7 @@ public class SalaController {
         try {
             // 1. Cargar la vista de Butacas y obtener el controlador
             FXMLLoader loader = new FXMLLoader(getClass().getResource("ButacaView.fxml"));
-            Parent butacaView = FXMLLoader.load(getClass().getResource("ButacaView.fxml"));
+            Parent butacaView = loader.load();
             ButacaController butacaController = loader.getController();
 
             // 2. Inyectar dependencias cruciales
